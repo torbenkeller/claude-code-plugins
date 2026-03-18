@@ -18,11 +18,14 @@ Enables AI agents to run, test, and interact with Flutter apps on iOS simulators
 ## Installation
 
 ```bash
-# Add this marketplace
+# Step 1: Add this marketplace (only needed once)
 /plugin marketplace add torbenkeller/claude-code-plugins
 
-# Install the Flutter Agent Connect plugin
+# Step 2: Install the Flutter Agent Connect plugin
 /plugin install flutter-agent-connect@torbenkeller-plugins
+
+# Step 3: Reload plugins to activate
+/reload-plugins
 ```
 
 ## Prerequisites

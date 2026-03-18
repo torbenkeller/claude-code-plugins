@@ -1,5 +1,4 @@
 {
   "name": "flutter-agent-connect",
-  "description": "Enables AI agents to run, test, and interact with Flutter apps on iOS simulators and Android emulators via FAC (Flutter Agent Connect)",
-  "version": "1.0.0"
+  "description": "Enables AI agents to run, test, and interact with Flutter apps on iOS simulators and Android emulators via FAC (Flutter Agent Connect)"
 }
